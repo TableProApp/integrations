@@ -4,7 +4,7 @@
   "slug": "agent-skill",
   "name": "Agent Skill",
   "summary": "Add and list saved TablePro connections from an AI coding agent, with no form to fill in.",
-  "description": "A skill in the SKILL.md format for Claude Code and other agents that load skills. Ask the agent to add a database, and it reads the SSH details from your SSH config, builds a tablepro://import link and opens it. TablePro shows its review sheet, and nothing is saved until you confirm it.\n\nIt lists saved connections over AppleScript to avoid a duplicate name, and reads the new entry back afterwards. It copies the database password to your clipboard without printing it, so you can paste it into the connection editor. Every connection it adds asks before a write or is read only. It runs no query.\n\nInstall it by cloning the repository into your agent's skills folder. Needs macOS.",
+  "description": "A skill in the SKILL.md format for Claude Code and other agents that load skills. Ask the agent to add a database, and it reads the SSH details from your SSH config, builds a tablepro://import link and opens it. TablePro shows its review sheet, and nothing is saved until you confirm it.\n\nIt lists saved connections over AppleScript to avoid a duplicate name, and reads the new entry back afterwards. For the database password, it runs a command over SSH, with sudo, that reads the value from a file on your server and copies it to your clipboard without printing it, so you can paste it into the connection editor. If Universal Clipboard is on, the password can reach your other devices. Every connection it adds asks before a write or is read only. It runs no query.\n\nInstall it by cloning the repository into your agent's skills folder. Needs macOS.",
   "tier": "community",
   "status": {
     "state": "active"
@@ -49,7 +49,7 @@
     "accessNote": "AppleScript lists only connections whose External Clients level is not Blocked. An import link saves nothing until you confirm its review sheet.",
     "lowersSafeMode": false,
     "network": "internet",
-    "networkNote": "The agent sends what it reads, such as connection names, hosts and ports, to its model provider.",
+    "networkNote": "The agent sends what it reads, such as connection names, hosts and ports, to its model provider. The password is never printed, so it is not sent.",
     "account": false,
     "payment": "free"
   },
