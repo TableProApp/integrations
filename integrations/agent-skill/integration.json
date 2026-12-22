@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schema/integration.schema.json",
+  "schemaVersion": 1,
+  "slug": "agent-skill",
+  "name": "Agent Skill",
+  "summary": "Add and list saved TablePro connections from an AI coding agent, with no form to fill in.",
+  "description": "A skill in the SKILL.md format for Claude Code and other agents that load skills. Ask the agent to add a database, and it reads the SSH details from your SSH config, builds a tablepro://import link and opens it. TablePro shows its review sheet, and nothing is saved until you confirm it.\n\nIt lists saved connections over AppleScript to avoid a duplicate name, and reads the new entry back afterwards. It copies the database password to your clipboard without printing it, so you can paste it into the connection editor. Every connection it adds asks before a write or is read only. It runs no query.\n\nInstall it by cloning the repository into your agent's skills folder. Needs macOS.",
+  "tier": "community",
+  "status": {
+    "state": "active"
+  },
+  "publisher": {
+    "name": "Hargun Singh Rana",
+    "github": "hargunrana",
+    "githubId": 81432834
+  },
+  "source": {
+    "type": "github",
+    "repo": "hargunrana/agent-skill-for-tablepro",
+    "repoId": 1507543377
+  },
+  "license": "MIT",
+  "install": {
+    "type": "github-release",
+    "url": "https://github.com/hargunrana/agent-skill-for-tablepro/releases/latest"
+  },
+  "host": {
+    "name": "Claude Code",
+    "url": "https://claude.com/product/claude-code"
+  },
+  "minTableProVersion": {
+    "macos": "0.91.1"
+  },
+  "platforms": [
+    "macos"
+  ],
+  "categories": [
+    "ai-clients"
+  ],
+  "surfaces": [
+    "url-scheme",
+    "applescript"
+  ],
+  "disclosures": {
+    "reads": [
+      "connections"
+    ],
+    "writes": [],
+    "accessNote": "AppleScript lists only connections whose External Clients level is not Blocked. An import link saves nothing until you confirm its review sheet.",
+    "lowersSafeMode": false,
+    "network": "internet",
+    "networkNote": "The agent sends what it reads, such as connection names, hosts and ports, to its model provider.",
+    "account": false,
+    "payment": "free"
+  },
+  "links": {
+    "homepage": "https://github.com/hargunrana/agent-skill-for-tablepro",
+    "issues": "https://github.com/hargunrana/agent-skill-for-tablepro/issues"
+  },
+  "icon": "icon.png",
+  "keywords": [
+    "skill",
+    "agent",
+    "claude",
+    "connections",
+    "ssh"
+  ],
+  "addedAt": "2026-12-22",
+  "lastVerifiedAt": "2026-12-22"
+}
