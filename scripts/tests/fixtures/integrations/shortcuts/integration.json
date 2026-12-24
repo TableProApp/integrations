@@ -24,7 +24,7 @@
   "license": "AGPL-3.0-only",
   "install": {
     "type": "built-in",
-    "docs": "https://docs.tablepro.app/mac/apple-shortcuts"
+    "docs": "https://docs.tablepro.app/integrations/ios-shortcuts"
   },
   "host": {
     "name": "Shortcuts",
@@ -54,7 +54,7 @@
     "payment": "free"
   },
   "links": {
-    "homepage": "https://docs.tablepro.app/mac/apple-shortcuts",
+    "homepage": "https://docs.tablepro.app/integrations/ios-shortcuts",
     "issues": "https://github.com/TableProApp/TablePro/issues"
   },
   "icon": "icon.png",

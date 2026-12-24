@@ -62,7 +62,7 @@
   },
   "links": {
     "homepage": "https://www.raycast.com/ngoquocdat/tablepro",
-    "docs": "https://docs.tablepro.app/mac/raycast",
+    "docs": "https://docs.tablepro.app/integrations/raycast",
     "issues": "https://github.com/raycast/extensions/issues",
     "changelog": "https://github.com/raycast/extensions/blob/main/extensions/tablepro/CHANGELOG.md"
   },

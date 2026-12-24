@@ -24,7 +24,7 @@
   "license": "AGPL-3.0-only",
   "install": {
     "type": "built-in",
-    "docs": "https://docs.tablepro.app/mac/ai-clients#connect-an-app"
+    "docs": "https://docs.tablepro.app/integrations/mcp-clients#zed"
   },
   "host": {
     "name": "Zed",
@@ -56,7 +56,7 @@
     "payment": "free"
   },
   "links": {
-    "homepage": "https://docs.tablepro.app/mac/ai-clients#connect-an-app",
+    "homepage": "https://docs.tablepro.app/integrations/mcp-clients#zed",
     "docs": "https://docs.tablepro.app/developers/mcp-tools",
     "issues": "https://github.com/TableProApp/TablePro/issues"
   },
