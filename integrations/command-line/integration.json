@@ -24,7 +24,7 @@
   "license": "AGPL-3.0-only",
   "install": {
     "type": "built-in",
-    "docs": "https://docs.tablepro.app/integrations/terminal"
+    "docs": "https://docs.tablepro.app/mac/command-line"
   },
   "minTableProVersion": {
     "macos": "0.57.0"
@@ -48,8 +48,8 @@
     "payment": "free"
   },
   "links": {
-    "homepage": "https://docs.tablepro.app/integrations/terminal",
-    "docs": "https://docs.tablepro.app/connections/urls",
+    "homepage": "https://docs.tablepro.app/mac/command-line",
+    "docs": "https://docs.tablepro.app/databases/connection-urls",
     "issues": "https://github.com/TableProApp/TablePro/issues"
   },
   "icon": "icon.png",
