@@ -3,8 +3,8 @@
   "schemaVersion": 1,
   "slug": "command-line",
   "name": "Command line",
-  "summary": "Open database URLs and SQL files in TablePro from Terminal with the tablepro command.",
-  "description": "The tablepro command opens a connection URL, a database file or a SQL file in TablePro. A SQL file opens in a query tab.\n\nA URL that matches a saved connection uses it. Any other URL opens a temporary session that is not saved. Scripts can also run open -b com.TablePro with the same URL.",
+  "summary": "Query and export from your saved connections in the shell, or open a database in TablePro.",
+  "description": "tablepro query runs SQL on a saved connection and prints the rows, and tablepro export writes tables as CSV, JSON or SQL. Both need TablePro 0.83 or later with the MCP server on, and follow the connection's External Clients level.\n\nThe command also opens a connection URL, a database file or a SQL file in TablePro. A SQL file opens in a query tab.\n\nA URL that matches a saved connection uses it. Any other URL opens a temporary session that is not saved. Scripts can also run open -b com.TablePro with the same URL.",
   "tier": "official",
   "status": {
     "state": "active"
@@ -40,8 +40,16 @@
     "database-url"
   ],
   "disclosures": {
-    "reads": [],
-    "writes": [],
+    "reads": [
+      "connections",
+      "schema",
+      "data"
+    ],
+    "writes": [
+      "data",
+      "schema"
+    ],
+    "accessNote": "Each connection's External Clients level and Safe Mode apply to tablepro query.",
     "lowersSafeMode": false,
     "network": "none",
     "account": false,
